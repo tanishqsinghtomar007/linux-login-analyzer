@@ -1,0 +1,7 @@
+FAILED_PASSWORD = "Failed password"
+
+IP_INDEX = 8
+
+USER_INDEX = 6
+
+SUSPICIOUS_THRESHOLD = 5
