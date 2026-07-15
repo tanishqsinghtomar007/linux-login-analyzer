@@ -28,7 +28,9 @@ linux-login-analyzer/
 ├── auth.log
 └── README.md
 ```
+## Screenshot
 
+![Linux Login Analyzer Output](screenshots/report.png)
 ---
 
 ## How it Works
